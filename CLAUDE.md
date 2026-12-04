@@ -73,7 +73,6 @@ npm run lint    # ESLint
 
 ## CI/CD
 
-- **deploy.yml**: GitHub Pagesへ自動デプロイ
 - **Husky + lint-staged**: pre-commit hooks
 
 ## ICC解析ライブラリ
